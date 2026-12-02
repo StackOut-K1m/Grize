@@ -14,7 +14,7 @@
 
 | | |
 |---|---|
-| 개발 기간 | 2026.10.11 ~ 11.20 |
+| 개발 기간 | 2026.10.11 ~ 12.01 |
 | 서비스 기간 | 2026.10.30 ~ 11.27 |
 | 팀 | 7명 (SSAFY 15기 자율 프로젝트) |
 | 맡은 일 | 인프라, 백엔드, 에셋 일부 |
@@ -114,7 +114,7 @@ flowchart LR
 
 **Grize** is a side-scrolling action roguelite that runs in the browser. When you defeat a boss you absorb its shadow, and from then on you can transform into that boss ("mimicry") and use its skills.
 
-- **Team project** (7 people, SSAFY, Oct–Nov 2026). The live service ran from Oct 30 to Nov 27, 2026. As of Nov 22: 215 accounts, 1,401 expeditions played, 225 hours of total play time; 36 of 49 player requests shipped across 15 updates.
+- **Team project** (7 people, SSAFY, Oct–Dec 2026). The live service ran from Oct 30 to Nov 27, 2026. As of Nov 22: 215 accounts, 1,401 expeditions played, 225 hours of total play time; 36 of 49 player requests shipped across 15 updates.
 - **Role: infrastructure and backend, plus some assets.** Database design and API specs, email / Google sign-in with JWT, the first version of server-side expedition saving (checkpoints and settlement), wiring the client's expedition flow to the server, and the whole deployment: Docker Compose, nginx with TLS, Jenkins CI/CD, separate production and development stacks on one server, daily DB backups. Also produced the chapter-3 boss Kairon (sprite and skill effects) and the new plaza background and NPCs for the itch.io build.
 - **Stack**: Phaser 3 + React (TypeScript) on the client; Spring Boot 3 + MySQL 8 with WebSocket rooms on the server; one shared content package (JSON validated with Zod) read by both.
 - **Notable parts**: the server keeps each run's plan and checks reported results against it (idempotent writes with revision checks); honeypot monsters and k-NN anomaly scores against forged clears; lossless WebP and split asset packs cut chapter loading from 25 s to 8 s.
